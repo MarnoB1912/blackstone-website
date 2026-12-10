@@ -1,1113 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blackstone Tech | Websites &amp; AI for Growing Businesses</title>
-    <meta name="description" content="Blackstone Tech designs and builds professional websites, web apps and AI assistants for small and growing businesses in South Africa and worldwide. Get a free homepage demo before you pay.">
-    <link rel="canonical" href="https://www.blackstone-tech.co.za/">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="icon" href="https://www.blackstone-tech.co.za/logo.png" type="image/png">
-    <meta property="og:title" content="Blackstone Tech | Websites &amp; AI for Growing Businesses">
-    <meta property="og:description" content="Professional websites, web apps and AI assistants for small and growing businesses. Get a free homepage demo before you pay.">
-    <meta property="og:url" content="https://www.blackstone-tech.co.za/">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.blackstone-tech.co.za/whirker-mockup.jpeg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blackstone Tech | Websites &amp; AI for Growing Businesses">
-    <meta name="twitter:description" content="Professional websites, web apps and AI assistants for small and growing businesses. Get a free homepage demo before you pay.">
-    <meta name="twitter:image" content="https://www.blackstone-tech.co.za/whirker-mockup.jpeg">
-    <link rel="preload" as="image" href="https://www.blackstone-tech.co.za/logo.webp">
-    <meta name="theme-color" content="#08080A">
-    <!-- TODO: Add your Google Search Console verification meta tag (or verify via DNS) once you have the code. -->
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Blackstone Tech",
-  "alternateName": ["Blackstone", "Blackstone-Tech"],
-  "url": "https://www.blackstone-tech.co.za",
-  "logo": "https://www.blackstone-tech.co.za/logo.png",
-  "sameAs": []
-}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blackstone Tech | Websites &amp; AI for Growing Businesses</title>
+<meta name="description" content="Blackstone Tech designs and builds professional websites, web apps and AI assistants for small and growing businesses in South Africa and worldwide. Get a free homepage demo before you pay.">
+<link rel="canonical" href="https://www.blackstone-tech.co.za/">
+<link rel="icon" href="/logo.png" type="image/png">
+<meta property="og:title" content="Blackstone Tech | Websites &amp; AI for Growing Businesses">
+<meta property="og:description" content="Professional websites, web apps and AI assistants for small and growing businesses. Get a free homepage demo before you pay.">
+<meta property="og:url" content="https://www.blackstone-tech.co.za/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.blackstone-tech.co.za/whirker-mockup.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Blackstone Tech","url":"https://www.blackstone-tech.co.za","logo":"https://www.blackstone-tech.co.za/logo.png","email":"admin@blackstone-tech.co.za","sameAs":["https://www.facebook.com/61587165462459"]}
 </script>
-    <style>
-        :root {
-            --bg: #08080A;
-            --bg-2: #0C0C10;
-            --panel: #101015;
-            --ink: #ECECEE;
-            --ink-dim: #9A9AA4;
-            --ink-dimmer: #5A5A64;
-            --line: rgba(255, 255, 255, 0.10);
-            --line-soft: rgba(255, 255, 255, 0.06);
-            --accent: #5B9FD8;
-            --accent-2: #92C4EE;
-            --accent-glow: rgba(91, 159, 216, 0.35);
-            --platinum: linear-gradient(180deg, #FFFFFF 0%, #B9C2CC 60%, #7E8893 100%);
-            --radius: 16px;
-            --ease: cubic-bezier(0.19, 1, 0.22, 1);
-            --mono: 'JetBrains Mono', 'Space Grotesk', monospace;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--bg);
-            color: var(--ink);
-            overflow-x: hidden;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-        }
-
-        ::selection { background: var(--accent); color: #04060A; }
-
-        a { color: inherit; text-decoration: none; }
-
-        /* Film grain overlay */
-        .grain {
-            position: fixed;
-            inset: -200%;
-            width: 500%;
-            height: 500%;
-            pointer-events: none;
-            z-index: 9000;
-            opacity: 0.035;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-            animation: grainShift 0.6s steps(2) infinite;
-        }
-
-        @keyframes grainShift {
-            0% { transform: translate(0, 0); }
-            50% { transform: translate(-2%, 1%); }
-            100% { transform: translate(1%, -1%); }
-        }
-
-        /* Scroll progress bar */
-        .progress-bar {
-            position: fixed;
-            top: 0; left: 0;
-            height: 2px;
-            width: 0%;
-            background: linear-gradient(90deg, var(--accent), var(--accent-2));
-            z-index: 9500;
-            box-shadow: 0 0 12px var(--accent-glow);
-        }
-
-        /* Custom cursor */
-        @media (hover: hover) and (pointer: fine) {
-            *, *::before, *::after { cursor: none !important; }
-        }
-        .cursor, .cursor-ring {
-            position: fixed; top: 0; left: 0;
-            pointer-events: none; z-index: 9999;
-            transform: translate(-50%, -50%);
-            border-radius: 50%;
-        }
-        .cursor { width: 7px; height: 7px; background: var(--accent); }
-        .cursor-ring {
-            width: 36px; height: 36px;
-            border: 1px solid rgba(255,255,255,0.35);
-            transition: width 0.3s var(--ease), height 0.3s var(--ease), border-color 0.3s ease, background 0.3s ease;
-        }
-        .cursor-hover .cursor-ring {
-            width: 62px; height: 62px;
-            border-color: var(--accent);
-            background: rgba(91,159,216,0.08);
-        }
-
-        /* Preloader */
-        .preloader {
-            position: fixed; inset: 0; z-index: 10000;
-            background: var(--bg);
-            display: flex; flex-direction: column;
-            align-items: center; justify-content: center;
-            gap: 2rem;
-            transition: opacity 0.7s var(--ease), visibility 0.7s var(--ease);
-        }
-        .preloader.fade-out { opacity: 0; visibility: hidden; pointer-events: none; }
-        .preloader-logo {
-            width: min(340px, 78vw); height: auto;
-            filter: brightness(0) invert(1);
-            opacity: 0;
-            animation: preFade 1s var(--ease) 0.2s forwards;
-        }
-        @keyframes preFade { to { opacity: 0.95; } }
-        .pre-counter {
-            font-family: var(--mono);
-            font-size: 0.85rem;
-            letter-spacing: 0.3em;
-            color: var(--ink-dimmer);
-        }
-        .pre-line {
-            width: min(300px, 70vw); height: 1px;
-            background: var(--line);
-            position: relative; overflow: hidden;
-        }
-        .pre-line::after {
-            content: ''; position: absolute; inset: 0;
-            background: linear-gradient(90deg, var(--accent), var(--accent-2));
-            transform: scaleX(0); transform-origin: left;
-            animation: preLoad 1.6s var(--ease) forwards;
-        }
-        @keyframes preLoad { to { transform: scaleX(1); } }
-
-        /* ===== NAV ===== */
-        nav {
-            position: fixed; top: 0; width: 100%;
-            height: 84px; z-index: 1000;
-            padding: 0 clamp(1.25rem, 4vw, 3.5rem);
-            display: flex; align-items: center; justify-content: space-between;
-            transition: height 0.4s var(--ease), background 0.4s var(--ease), border-color 0.4s var(--ease), backdrop-filter 0.4s var(--ease);
-            border-bottom: 1px solid transparent;
-        }
-        nav.scrolled {
-            height: 66px;
-            background: rgba(8, 8, 10, 0.65);
-            backdrop-filter: blur(20px) saturate(140%);
-            -webkit-backdrop-filter: blur(20px) saturate(140%);
-            border-bottom: 1px solid var(--line-soft);
-        }
-        .logo-container { display: flex; align-items: center; transition: transform 0.4s var(--ease); }
-        .logo-img { display: block; height: 42px; width: auto; object-fit: contain; filter: brightness(0) invert(1) drop-shadow(0 1px 6px rgba(0,0,0,0.55)); transition: height 0.4s var(--ease); }
-        nav.scrolled .logo-img { height: 34px; }
-        .nav-right { display: flex; align-items: center; gap: 2.5rem; }
-        .nav-links { display: flex; gap: 2.2rem; list-style: none; align-items: center; }
-        .nav-links a {
-            font-family: var(--mono);
-            font-size: 0.78rem;
-            letter-spacing: 0.05em;
-            color: var(--ink-dim);
-            text-transform: uppercase;
-            position: relative;
-            transition: color 0.3s ease;
-        }
-        .nav-links a .idx { color: var(--ink-dimmer); margin-right: 0.4rem; font-size: 0.7rem; }
-        .nav-links a:hover { color: var(--ink); }
-        .nav-cta {
-            font-family: var(--mono);
-            font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase;
-            padding: 0.7rem 1.4rem;
-            border: 1px solid var(--line);
-            border-radius: 50px;
-            color: var(--ink) !important;
-            transition: all 0.4s var(--ease);
-            display: inline-flex; align-items: center; gap: 0.5rem;
-        }
-        .nav-cta::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
-        .nav-cta:hover { background: var(--ink); color: var(--bg) !important; border-color: var(--ink); }
-        .nav-cta:hover::before { background: var(--bg); box-shadow: none; }
-
-        .nav-toggle {
-            display: none; flex-direction: column; gap: 5px;
-            width: 44px; height: 44px; border: 1px solid var(--line);
-            background: transparent; border-radius: 12px;
-            align-items: center; justify-content: center;
-        }
-        .nav-toggle span { width: 18px; height: 1.5px; background: var(--ink); transition: transform 0.3s var(--ease), opacity 0.3s ease; }
-        .nav-toggle[aria-expanded='true'] span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-        .nav-toggle[aria-expanded='true'] span:nth-child(2) { opacity: 0; }
-        .nav-toggle[aria-expanded='true'] span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-        .mobile-menu { display: none; }
-
-        /* ===== Shared ===== */
-        .section { padding: clamp(6rem, 13vw, 12rem) clamp(1.25rem, 4vw, 3.5rem); position: relative; }
-        .wrap { max-width: 1340px; margin: 0 auto; }
-
-        .label {
-            font-family: var(--mono);
-            font-size: 0.74rem;
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
-            color: var(--accent);
-            display: inline-flex; align-items: center; gap: 0.7rem;
-        }
-        .label::before { content: ''; width: 28px; height: 1px; background: var(--accent); }
-
-        .section-head { max-width: 1340px; margin: 0 auto 5rem; }
-        .section-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(2.2rem, 5.5vw, 4.4rem);
-            font-weight: 600;
-            letter-spacing: -0.03em;
-            line-height: 1.02;
-            margin-top: 1.6rem;
-        }
-        .section-sub {
-            color: var(--ink-dim);
-            font-size: 1.1rem;
-            max-width: 540px;
-            margin-top: 1.4rem;
-            line-height: 1.7;
-        }
-
-        /* ===== HERO ===== */
-        .hero {
-            min-height: 100svh;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 100px clamp(1.25rem, 4vw, 3.5rem) 0;
-            overflow: hidden;
-        }
-        #network-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-        .hero-aura {
-            position: absolute; z-index: 0; border-radius: 50%;
-            filter: blur(110px); pointer-events: none;
-        }
-        .hero-aura.a1 { top: -10%; right: 2%; width: 540px; height: 540px; background: radial-gradient(circle, var(--accent-glow), transparent 70%); opacity: 0.55; animation: drift 12s ease-in-out infinite; }
-        .hero-aura.a2 { bottom: -20%; left: -5%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(91,159,216,0.18), transparent 70%); opacity: 0.5; animation: drift 16s ease-in-out infinite reverse; }
-        @keyframes drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(40px,-40px); } }
-
-        /* Monolith watermark */
-        .hero-watermark {
-            position: absolute;
-            bottom: -3vw; left: 50%;
-            transform: translateX(-50%);
-            font-family: 'Space Grotesk', sans-serif;
-            font-weight: 700;
-            font-size: 23vw;
-            line-height: 0.8;
-            letter-spacing: -0.04em;
-            white-space: nowrap;
-            color: transparent;
-            -webkit-text-stroke: 1px rgba(255,255,255,0.05);
-            z-index: 0;
-            pointer-events: none;
-            user-select: none;
-        }
-
-        .hero-inner { position: relative; z-index: 2; max-width: 1340px; margin: 0 auto; width: 100%; }
-        .hero-top {
-            display: flex; justify-content: space-between;
-            align-items: flex-end; gap: 2rem;
-            border-bottom: 1px solid var(--line-soft);
-            padding-bottom: 1.4rem; margin-bottom: 2.8rem;
-            flex-wrap: wrap;
-        }
-        .hero-meta { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.12em; color: var(--ink-dim); text-transform: uppercase; }
-        .hero-meta strong { color: var(--ink); font-weight: 500; }
-
-        .hero h1 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(2.9rem, 9vw, 8.2rem);
-            font-weight: 600;
-            line-height: 0.96;
-            letter-spacing: -0.04em;
-        }
-        .hero h1 .line { display: block; overflow: hidden; }
-        .hero h1 .line > span { display: block; transform: translateY(110%); animation: riseUp 1s var(--ease) forwards; }
-        .hero h1 .line:nth-child(1) > span { animation-delay: 0.1s; }
-        .hero h1 .line:nth-child(2) > span { animation-delay: 0.24s; }
-        .hero h1 .line:nth-child(3) > span { animation-delay: 0.38s; }
-        @keyframes riseUp { to { transform: translateY(0); } }
-
-        .hero h1 .grad {
-            background: var(--platinum);
-            -webkit-background-clip: text; background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .hero h1 .accent-word {
-            font-style: italic; font-weight: 400;
-            background: linear-gradient(120deg, var(--accent), var(--accent-2));
-            -webkit-background-clip: text; background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .hero-bottom {
-            display: flex; justify-content: space-between; align-items: flex-end;
-            gap: 3rem; margin-top: 3rem; flex-wrap: wrap;
-            opacity: 0; animation: fadeIn 1s ease 0.7s forwards;
-        }
-        @keyframes fadeIn { to { opacity: 1; } }
-        .hero-sub { max-width: 440px; color: var(--ink-dim); font-size: 1.08rem; line-height: 1.7; }
-        .hero-sub a { color: var(--accent-2); border-bottom: 1px solid transparent; transition: border-color 0.3s; }
-        .hero-sub a:hover { border-bottom-color: var(--accent); }
-        .hero-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
-
-        /* Buttons */
-        .btn {
-            font-family: var(--mono);
-            font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase;
-            padding: 1.05rem 2rem; border-radius: 50px;
-            display: inline-flex; align-items: center; gap: 0.7rem;
-            transition: transform 0.4s var(--ease), background 0.4s var(--ease), color 0.4s var(--ease), box-shadow 0.4s var(--ease);
-            border: 1px solid transparent; cursor: pointer; white-space: nowrap;
-        }
-        .btn svg { transition: transform 0.4s var(--ease); }
-        .btn-primary { background: var(--ink); color: var(--bg); box-shadow: 0 0 0 rgba(91,159,216,0); }
-        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
-        .btn-primary:hover svg { transform: translate(4px, -4px); }
-        .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
-        .btn-ghost:hover { border-color: var(--accent); color: var(--accent-2); transform: translateY(-3px); }
-
-        .scroll-cue {
-            position: absolute; bottom: 1.6rem; left: 50%; transform: translateX(-50%);
-            font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.3em;
-            color: var(--ink-dimmer); text-transform: uppercase;
-            display: flex; flex-direction: column; align-items: center; gap: 0.6rem;
-            z-index: 2; opacity: 0; animation: fadeIn 1s ease 1.4s forwards;
-        }
-        .scroll-cue .bar { width: 1px; height: 40px; background: linear-gradient(var(--accent), transparent); animation: cuebar 2s ease-in-out infinite; transform-origin: top; }
-        @keyframes cuebar { 0%,100% { transform: scaleY(0.3); opacity: 0.4; } 50% { transform: scaleY(1); opacity: 1; } }
-
-        /* ===== MARQUEE ===== */
-        .marquee { border-top: 1px solid var(--line-soft); border-bottom: 1px solid var(--line-soft); padding: 1.5rem 0; overflow: hidden; white-space: nowrap; background: var(--bg-2); }
-        .marquee-track { display: inline-flex; align-items: center; gap: 3rem; animation: marquee 30s linear infinite; }
-        .marquee-track span {
-            font-family: 'Space Grotesk', sans-serif; font-weight: 500;
-            font-size: 1.25rem; color: var(--ink-dim);
-            display: inline-flex; align-items: center; gap: 3rem;
-        }
-        .marquee-track span::after { content: '◆'; font-size: 0.55rem; color: var(--accent); }
-        @keyframes marquee { to { transform: translateX(-50%); } }
-
-        /* ===== MANIFESTO ===== */
-        .manifesto { padding: clamp(7rem, 16vw, 14rem) clamp(1.25rem, 4vw, 3.5rem); }
-        .manifesto-inner { max-width: 1100px; margin: 0 auto; }
-        .manifesto p {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(1.6rem, 4.2vw, 3.3rem);
-            font-weight: 400;
-            line-height: 1.28;
-            letter-spacing: -0.02em;
-        }
-        .manifesto .mw { color: var(--ink-dimmer); transition: color 0.4s ease; }
-        .manifesto .mw.lit { color: var(--ink); }
-        .manifesto .accent { color: var(--accent); }
-
-        /* ===== SERVICES (index list) ===== */
-        .svc-list { max-width: 1340px; margin: 0 auto; border-top: 1px solid var(--line); }
-        .svc-row {
-            position: relative;
-            display: grid;
-            grid-template-columns: 70px 1fr auto;
-            align-items: center;
-            gap: 2rem;
-            padding: 2.2rem 1.5rem;
-            border-bottom: 1px solid var(--line);
-            transition: background 0.5s var(--ease), padding 0.5s var(--ease);
-            overflow: hidden;
-        }
-        .svc-row::before {
-            content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 2px;
-            background: linear-gradient(var(--accent), var(--accent-2));
-            transform: scaleY(0); transform-origin: top; transition: transform 0.5s var(--ease);
-        }
-        .svc-num { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-dimmer); transition: color 0.4s ease; }
-        .svc-main { display: flex; flex-direction: column; gap: 0; }
-        .svc-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: clamp(1.5rem, 3.4vw, 2.6rem);
-            font-weight: 500; letter-spacing: -0.02em;
-            transition: transform 0.5s var(--ease), color 0.4s ease;
-        }
-        .svc-desc {
-            color: var(--ink-dim); font-size: 1rem; line-height: 1.6;
-            max-width: 620px;
-            max-height: 0; opacity: 0; overflow: hidden;
-            transition: max-height 0.55s var(--ease), opacity 0.45s ease, margin 0.5s var(--ease);
-        }
-        .svc-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-        .svc-tags li {
-            list-style: none; font-family: var(--mono); font-size: 0.68rem;
-            letter-spacing: 0.04em; text-transform: uppercase;
-            color: var(--ink-dim); padding: 0.35rem 0.75rem;
-            border: 1px solid var(--line); border-radius: 50px;
-        }
-        .svc-arrow { color: var(--ink-dimmer); transition: transform 0.5s var(--ease), color 0.4s ease; }
-
-        .svc-row:hover { background: var(--bg-2); }
-        .svc-row:hover::before { transform: scaleY(1); }
-        .svc-row:hover .svc-num { color: var(--accent); }
-        .svc-row:hover .svc-title { transform: translateX(14px); color: var(--ink); }
-        .svc-row:hover .svc-desc { max-height: 180px; opacity: 1; margin-top: 1rem; }
-        .svc-row:hover .svc-arrow { transform: translate(6px, -6px); color: var(--accent); }
-
-        /* ===== PROCESS (timeline) ===== */
-        .proc-grid { max-width: 1340px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
-        .proc-card {
-            padding: 2.4rem 2rem; border: 1px solid var(--line); border-radius: var(--radius);
-            background: linear-gradient(165deg, rgba(255,255,255,0.025), transparent);
-            position: relative; overflow: hidden;
-            transition: transform 0.5s var(--ease), border-color 0.5s ease, background 0.5s ease;
-        }
-        .proc-card:hover { transform: translateY(-6px); border-color: rgba(91,159,216,0.4); background: linear-gradient(165deg, rgba(91,159,216,0.06), transparent); }
-        .proc-num { font-family: var(--mono); font-size: 0.8rem; color: var(--accent); margin-bottom: 2.5rem; display: block; }
-        .proc-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem; font-weight: 500; margin-bottom: 0.7rem; }
-        .proc-card p { color: var(--ink-dim); font-size: 0.98rem; line-height: 1.65; }
-        .proc-card .ghost {
-            position: absolute; right: 1.2rem; bottom: -1.5rem;
-            font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 7rem;
-            color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.04);
-            line-height: 1; pointer-events: none;
-        }
-
-        /* ===== PORTFOLIO ===== */
-        .work-item {
-            max-width: 1340px; margin: 0 auto;
-            display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem);
-            align-items: center; padding: clamp(3rem, 7vw, 6rem) 0;
-            border-bottom: 1px solid var(--line);
-        }
-        .work-item:first-of-type { border-top: 1px solid var(--line); }
-        .work-item.flip .work-visual { order: 2; }
-        .work-visual {
-            position: relative; aspect-ratio: 4/3; border-radius: var(--radius);
-            overflow: hidden; border: 1px solid var(--line);
-            background-size: cover; background-position: center;
-        }
-        .work-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(8,8,10,0.4)); transition: opacity 0.5s; }
-        .work-visual img, .work-visual { transition: transform 0.7s var(--ease); }
-        .work-item:hover .work-visual { transform: scale(1.015); border-color: rgba(91,159,216,0.4); }
-        .work-meta { font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); display: flex; gap: 1.2rem; align-items: center; }
-        .work-meta .yr { color: var(--ink-dimmer); }
-        .work-info h3 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 600; letter-spacing: -0.03em; margin: 1.4rem 0 1.2rem; }
-        .work-info p { color: var(--ink-dim); font-size: 1.05rem; line-height: 1.75; max-width: 520px; }
-        .work-link { display: inline-flex; align-items: center; gap: 0.6rem; margin-top: 1.8rem; font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 0.4rem; transition: gap 0.4s var(--ease), color 0.4s ease, border-color 0.4s ease; }
-        .work-link:hover { gap: 1.1rem; color: var(--accent-2); border-color: var(--accent); }
-
-        /* ===== STATS ===== */
-        .stats { display: grid; grid-template-columns: repeat(3, 1fr); max-width: 1340px; margin: 0 auto; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
-        .stat { padding: clamp(2.5rem, 5vw, 4rem); border-right: 1px solid var(--line); position: relative; }
-        .stat:last-child { border-right: none; }
-        .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: clamp(3rem, 7vw, 5.2rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1; background: var(--platinum); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-        .stat-label { font-family: var(--mono); font-size: 0.76rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-dim); margin-top: 1rem; }
-
-        /* ===== CTA + CONTACT ===== */
-        .cta { padding: clamp(7rem, 14vw, 13rem) clamp(1.25rem, 4vw, 3.5rem) clamp(5rem, 9vw, 8rem); text-align: center; position: relative; overflow: hidden; }
-        .cta-aura { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 700px; height: 500px; background: radial-gradient(ellipse, var(--accent-glow), transparent 70%); filter: blur(100px); opacity: 0.5; pointer-events: none; }
-        .cta-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
-        .cta h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.6rem, 7vw, 6rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1.0; }
-        .cta h2 .it { font-style: italic; font-weight: 400; background: linear-gradient(120deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-        .cta > .cta-inner > p { color: var(--ink-dim); font-size: 1.15rem; max-width: 560px; margin: 1.8rem auto 0; line-height: 1.7; }
-
-        .contact-form {
-            max-width: 620px; margin: 3.5rem auto 0; display: grid; gap: 1.1rem;
-            text-align: left;
-            background: linear-gradient(165deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
-            border: 1px solid var(--line); border-radius: 22px; padding: 2.4rem;
-            backdrop-filter: blur(10px);
-        }
-        .contact-form label { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dim); display: grid; gap: 0.55rem; }
-        .contact-form input, .contact-form textarea {
-            width: 100%; padding: 0.95rem 1.05rem; border-radius: 12px;
-            border: 1px solid var(--line); background: rgba(255,255,255,0.025);
-            color: var(--ink); font-family: 'Inter', sans-serif; font-size: 1rem;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
-        }
-        .contact-form input:focus, .contact-form textarea:focus {
-            outline: none; border-color: var(--accent);
-            background: rgba(91,159,216,0.05);
-            box-shadow: 0 0 0 3px rgba(91,159,216,0.16);
-        }
-        .contact-form textarea { min-height: 140px; resize: vertical; }
-        .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--ink-dimmer); }
-        .contact-form .btn { width: 100%; justify-content: center; margin-top: 0.5rem; }
-
-        /* ===== FOOTER ===== */
-        footer { border-top: 1px solid var(--line); padding: clamp(4rem, 8vw, 6rem) clamp(1.25rem, 4vw, 3.5rem) 0; position: relative; overflow: hidden; }
-        .footer-grid { max-width: 1340px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 3rem; padding-bottom: 4rem; }
-        .footer-logo { height: 40px; width: auto; filter: brightness(0) invert(1); opacity: 0.92; margin-bottom: 1.6rem; }
-        .footer-desc { color: var(--ink-dim); line-height: 1.7; max-width: 320px; font-size: 0.96rem; margin-bottom: 1.8rem; }
-        .footer-social { display: flex; gap: 0.6rem; }
-        .social-icon { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 11px; display: flex; align-items: center; justify-content: center; color: var(--ink-dim); transition: all 0.4s var(--ease); }
-        .social-icon:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); transform: translateY(-3px); }
-        .footer-col h4 { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-dimmer); margin-bottom: 1.4rem; }
-        .footer-col ul { list-style: none; }
-        .footer-col li { margin-bottom: 0.85rem; }
-        .footer-col a { color: var(--ink-dim); font-size: 0.96rem; transition: color 0.3s ease, padding 0.3s ease; }
-        .footer-col a:hover { color: var(--ink); padding-left: 5px; }
-        .footer-bottom { max-width: 1340px; margin: 0 auto; padding: 1.8rem 0 2rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--ink-dimmer); text-transform: uppercase; }
-        .footer-watermark {
-            font-family: 'Space Grotesk', sans-serif; font-weight: 700;
-            font-size: 17vw; line-height: 0.78; letter-spacing: -0.04em;
-            text-align: center; white-space: nowrap;
-            color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,0.045);
-            margin: 0 auto; padding-bottom: 0.2rem; user-select: none; pointer-events: none;
-        }
-
-        /* ===== Reveal ===== */
-        .reveal { opacity: 0; transform: translateY(34px); transition: opacity 0.9s var(--ease), transform 0.9s var(--ease); }
-        .reveal.active { opacity: 1; transform: translateY(0); }
-        .reveal[data-delay="1"] { transition-delay: 0.08s; }
-        .reveal[data-delay="2"] { transition-delay: 0.16s; }
-        .reveal[data-delay="3"] { transition-delay: 0.24s; }
-        .reveal[data-delay="4"] { transition-delay: 0.32s; }
-
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
-            .reveal { opacity: 1 !important; transform: none !important; }
-            .hero h1 .line > span { transform: none !important; }
-        }
-
-        /* ===== Responsive ===== */
-        @media (max-width: 1024px) {
-            .proc-grid { grid-template-columns: repeat(2, 1fr); }
-            .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
-        }
-        @media (max-width: 768px) {
-            .cursor, .cursor-ring { display: none; }
-            body { cursor: auto; }
-            .nav-links, .nav-cta.desktop { display: none; }
-            .nav-toggle { display: flex; }
-            .nav-right { gap: 1rem; }
-
-            .mobile-menu {
-                position: fixed; inset: 0; z-index: 999;
-                background: var(--bg); padding: 100px 1.5rem 2rem;
-                display: flex; flex-direction: column; gap: 0.5rem;
-                transform: translateY(-100%); transition: transform 0.5s var(--ease);
-            }
-            .mobile-menu.open { transform: translateY(0); }
-            .mobile-menu a {
-                font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 500;
-                padding: 1rem 0; border-bottom: 1px solid var(--line);
-                display: flex; justify-content: space-between; align-items: center;
-                color: var(--ink);
-            }
-            .mobile-menu a .idx { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-dimmer); }
-            .mobile-menu .btn { margin-top: 1.5rem; justify-content: center; }
-
-            .hero-top { align-items: flex-start; }
-            .hero-bottom { flex-direction: column; align-items: flex-start; }
-            .hero-actions { width: 100%; }
-            .btn { flex: 1; justify-content: center; }
-
-            .svc-row { grid-template-columns: 40px 1fr; gap: 1rem; padding: 1.8rem 0.5rem; }
-            .svc-arrow { display: none; }
-            .svc-desc { max-height: 200px; opacity: 1; margin-top: 0.8rem; }
-            .svc-row:hover .svc-title { transform: none; }
-            .svc-row::before { display: none; }
-
-            .work-item, .work-item.flip { grid-template-columns: 1fr; gap: 2rem; }
-            .work-item.flip .work-visual { order: 0; }
-
-            .stats { grid-template-columns: 1fr; }
-            .stat { border-right: none; border-bottom: 1px solid var(--line); }
-            .stat:last-child { border-bottom: none; }
-
-            .footer-grid { grid-template-columns: 1fr 1fr; }
-        }
-        @media (max-width: 480px) {
-            .proc-grid { grid-template-columns: 1fr; }
-            .footer-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-            .contact-form { padding: 1.6rem; }
-            .hero-watermark { font-size: 30vw; }
-        }
-        .proc-4 { grid-template-columns: repeat(4, 1fr); }
-        @media (max-width: 1024px) { .proc-4 { grid-template-columns: repeat(2, 1fr); } }
-        @media (max-width: 600px) { .proc-4 { grid-template-columns: 1fr; } }
-        .faq-list { max-width: 900px; margin: 0 auto; border-top: 1px solid var(--line); }
-        .faq-item { border-bottom: 1px solid var(--line); padding: 1.4rem 0.2rem; }
-        .faq-item summary { cursor: pointer; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-        .faq-item summary::-webkit-details-marker { display: none; }
-        .faq-item summary::after { content: '+'; color: var(--accent); font-family: var(--mono); transition: transform 0.3s var(--ease); }
-        .faq-item[open] summary::after { transform: rotate(45deg); }
-        .faq-item p { color: var(--ink-dim); margin-top: 0.9rem; line-height: 1.7; max-width: 70ch; }
-        .contact-form select { width: 100%; background: transparent; color: var(--ink); border: 0; border-bottom: 1px solid var(--line); padding: 0.8rem 0; font: inherit; }
-        .contact-form select option { background: var(--bg); color: var(--ink); }
-        .form-note { margin-top: 1.4rem; font-size: 0.85rem; color: var(--ink-dim); }
-        .form-note a { color: var(--accent-2); }
-    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident studio, plain words. IDEA: a design proof sheet, the client's site shown before they pay.
+   PICTURE: laptop + phone showing an example demo site. COLOUR: white, ink, logo blue. TYPE: Inter Tight / Inter. LAYOUT: left-edge grid, wide bands. */
+:root{--bg:#fff;--bg2:#f4f6f9;--ink:#0b0d10;--ink2:#4b5563;--line:#e5e8ee;--blue:#1d63d8;--blue2:#e8f0fd;--r:18px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-0.025em;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:48px;padding:0 1.4em;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn-main:hover{background:#174fb0;border-color:#174fb0}
+.btn-line{background:transparent}
+.btn-line:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.kicker{font:600 15px Inter,sans-serif;color:var(--blue);margin:0 0 14px}
+.sec-title{font-size:clamp(34px,4.6vw,52px);max-width:16ch}
+.sec-sub{color:var(--ink2);max-width:56ch;margin:18px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <div class="grain"></div>
-    <div class="progress-bar"></div>
-    <div class="cursor-ring"></div>
-    <div class="cursor"></div>
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#top" class="logo-container" aria-label="Blackstone Tech home">
-            <picture>
-                <source srcset="logo-cropped.webp" type="image/webp">
-                <img class="logo-img" src="logo-cropped.png" alt="Blackstone Tech logo" width="748" height="150">
-            </picture>
-        </a>
-        <div class="nav-right">
-            <ul class="nav-links">
-                <li><a href="#services"><span class="idx">01</span>Services</a></li>
-                <li><a href="#process"><span class="idx">02</span>Process</a></li>
-                <li><a href="#work"><span class="idx">03</span>Work</a></li>
-                <li><a href="#faq"><span class="idx">04</span>FAQ</a></li>
-            </ul>
-            <a href="#contact" class="nav-cta desktop">Free demo</a>
-            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
+<style>
+.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.nav img{height:34px;width:auto;display:block}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;color:var(--ink2)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;font-size:15px}
+@media(max-width:820px){.nav ul{display:none}.nav img{height:28px}}
+</style>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="Blackstone Tech home"><img src="logo-cropped.png" alt="Blackstone Tech" width="748" height="150"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-main">Free demo</a>
+  </div>
+</header>
+
+<style>
+.hero{padding:clamp(40px,6vw,84px) 0 clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:800}
+.mark{background:linear-gradient(transparent 62%,var(--blue2) 62%);padding:0 .06em}
+.hero p{font-size:clamp(18px,1.6vw,20px);color:var(--ink2);max-width:40ch;margin:26px 0 34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:0;list-style:none;font-size:15px;color:var(--ink2)}
+.ticks li::before{content:"✓";color:var(--blue);font-weight:700;margin-right:8px}
+/* picture */
+.stage{position:relative;aspect-ratio:1.18;max-width:600px;justify-self:end;width:100%}
+.laptop{position:absolute;left:0;top:4%;width:86%;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(15,30,60,.35),0 2px 0 #fff inset}
+.bar{display:flex;gap:6px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.bar i{width:9px;height:9px;border-radius:50%;background:#dfe3ea}
+.bar span{margin-left:10px;flex:1;height:18px;border-radius:6px;background:var(--bg2);font:500 11px Inter,sans-serif;color:#8a93a3;display:flex;align-items:center;padding:0 8px}
+.site{padding:6% 7% 8%}
+.site .top{display:flex;justify-content:space-between;align-items:center;font:700 13px "Inter Tight",sans-serif;margin-bottom:9%}
+.site .top em{font-style:normal;font-weight:500;color:#8a93a3;font-size:11px;letter-spacing:.02em}
+.site .hl{font:800 clamp(18px,2.3vw,28px)/1.05 "Inter Tight",sans-serif;letter-spacing:-.02em;max-width:12ch}
+.site .pill{display:inline-block;margin:7% 0;background:#0e7a5f;color:#fff;font:600 11px Inter,sans-serif;padding:7px 14px;border-radius:99px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tiles b{aspect-ratio:1.3;border-radius:8px;background:linear-gradient(135deg,#d7efe6,#eef6f2)}
+.tiles b:nth-child(2){background:linear-gradient(135deg,#e2e8f3,#f2f5fa)}
+.tiles b:nth-child(3){background:linear-gradient(135deg,#fde9cf,#fbf3e8)}
+.phone{position:absolute;right:0;bottom:0;width:31%;aspect-ratio:.5;border-radius:26px;background:#0b0d10;padding:7px;box-shadow:0 30px 60px -20px rgba(15,30,60,.45)}
+.phone .scr{height:100%;border-radius:20px;background:#fff;padding:14% 10%;display:flex;flex-direction:column;gap:9%}
+.phone .scr b{display:block;font:800 13px/1.1 "Inter Tight",sans-serif}
+.phone .scr i{display:block;height:34%;border-radius:10px;background:linear-gradient(135deg,#d7efe6,#eef6f2)}
+.phone .scr span{display:block;background:#0e7a5f;color:#fff;font:600 10px Inter,sans-serif;text-align:center;padding:7px;border-radius:99px}
+.chat{position:absolute;left:-2%;bottom:6%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.4;width:46%;box-shadow:0 20px 40px -20px rgba(15,30,60,.3)}
+.chat small{display:block;color:var(--blue);font-weight:600;font-size:11px;margin-bottom:4px}
+.example{position:absolute;top:-4px;right:2%;font-size:12px;color:#8a93a3}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stage{justify-self:center}}
+@media(max-width:600px){.site .top em{display:none}.chat{font-size:11px;width:44%;bottom:-6%;left:2%;padding:9px 10px}.chat small{font-size:10px}.site .hl{font-size:17px}.stage{margin-bottom:8%}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Websites &amp; AI that bring in <span class="mark">customers.</span></h1>
+      <p>We design and build professional websites, web apps and AI assistants for small and growing businesses. See your new homepage before you pay anything.</p>
+      <div class="ctas">
+        <a href="#contact" class="btn btn-main">Get your free demo <span aria-hidden="true">→</span></a>
+        <a href="#work" class="btn btn-line">See our work</a>
+      </div>
+      <ul class="ticks"><li>Free homepage demo</li><li>One fixed quote</li><li>South Africa &amp; worldwide</li></ul>
+    </div>
+    <div class="stage" aria-label="Example of a homepage demo on a laptop and phone" role="img">
+      <span class="example">Example demo</span>
+      <div class="laptop">
+        <div class="bar"><i></i><i></i><i></i><span>greenleaf-plumbing.co.za</span></div>
+        <div class="site">
+          <div class="top">Greenleaf Plumbing <em>Services · Areas · Contact</em></div>
+          <div class="hl">Burst pipe? We're there in an hour.</div>
+          <span class="pill">Get a quote on WhatsApp</span>
+          <div class="tiles"><b></b><b></b><b></b></div>
         </div>
+      </div>
+      <div class="phone"><div class="scr"><b>Greenleaf Plumbing</b><i></i><span>Call now</span></div></div>
+      <div class="chat"><small>AI assistant · 22:14</small>Yes, we work in Vanderbijlpark. Want me to book a callout for tomorrow morning?</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--bg2)}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:48px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.card svg{width:40px;height:40px;color:var(--blue);margin-bottom:22px}
+.card h3{font-size:24px;margin-bottom:10px}
+.card p{margin:0;color:var(--ink2)}
+.card ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.card li{font-size:13px;font-weight:500;background:var(--bg2);border-radius:99px;padding:5px 12px}
+@media(max-width:700px){.grid4{grid-template-columns:1fr}.card{padding:26px}}
+</style>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <p class="kicker">Services</p>
+    <h2 class="sec-title">Everything your business needs online.</h2>
+    <p class="sec-sub">One team designs, builds and looks after it, so you deal with one person, not five.</p>
+    <div class="grid4">
+      <div class="card">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="7" width="32" height="24" rx="3"/><path d="M4 13h32M14 36h12M20 31v5"/></svg>
+        <h3>Websites</h3>
+        <p>Fast, mobile-first websites that show up on Google and turn visitors into enquiries.</p>
+        <ul><li>Mobile-first</li><li>Google-ready</li><li>Enquiry forms</li></ul>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 9h26a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H17l-8 6v-6H7a3 3 0 0 1-3-3V12a3 3 0 0 1 3-3z"/><path d="M13 19h.01M20 19h.01M27 19h.01" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>AI assistants &amp; automation</h3>
+        <p>An assistant on your website or WhatsApp that answers questions, captures leads and books appointments, even after hours.</p>
+        <ul><li>Website chat</li><li>WhatsApp</li><li>Bookings</li></ul>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="14" height="14" rx="2"/><rect x="22" y="5" width="14" height="14" rx="2"/><rect x="4" y="23" width="14" height="12" rx="2"/><rect x="22" y="23" width="14" height="12" rx="2"/></svg>
+        <h3>Web apps, mobile apps &amp; platforms</h3>
+        <p>Custom portals, dashboards and platforms built around how your business works, like Whirker, the hiring platform we built and run.</p>
+        <ul><li>Custom software</li><li>Client portals</li><li>Mobile apps</li></ul>
+      </div>
+      <div class="card">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 4l13 5v10c0 8-6 14-13 17C13 33 7 27 7 19V9z"/><path d="M14 20l4 4 8-8"/></svg>
+        <h3>Hosting &amp; care</h3>
+        <p>We host, update and look after your site, so it stays fast, secure and up to date.</p>
+        <ul><li>Hosting</li><li>Updates</li><li>Changes on request</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border-top:2px solid var(--ink)}
+.step{padding:28px 28px 0 0}
+.step .n{font:800 56px/1 "Inter Tight",sans-serif;color:var(--blue);letter-spacing:-.04em}
+.step h3{font-size:22px;margin:18px 0 8px}
+.step p{margin:0;color:var(--ink2);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.step{padding-right:0}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 class="sec-title">See it first. Decide after.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Free demo</h3><p>Tell us about your business. We design your homepage from your Facebook page and logo, free.</p></div>
+      <div class="step"><div class="n">2</div><h3>Fixed quote</h3><p>Like it? We agree on pages and features and give you one fixed quote. No surprises.</p></div>
+      <div class="step"><div class="n">3</div><h3>Build</h3><p>We build the full site. You review everything on a private preview link first.</p></div>
+      <div class="step"><div class="n">4</div><h3>Launch &amp; care</h3><p>We put it live on your domain and look after it. Add AI tools whenever you're ready.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--ink);color:#fff}
+.work .kicker{color:#7fb0ff}
+.work .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.work img{width:100%;height:auto;border-radius:var(--r);display:block}
+.work p{color:#b6bdc9}
+.work .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:#b6bdc9;margin:22px 0 28px;padding:0;list-style:none}
+.work .meta li{border:1px solid #2a2f37;border-radius:99px;padding:5px 12px}
+.work .btn{border-color:#fff;color:#fff}
+.work .btn:hover{background:#fff;color:var(--ink)}
+@media(max-width:900px){.work .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <img src="whirker-mockup.jpeg" alt="Whirker shown on a laptop, tablet and phones" width="1200" height="800" loading="lazy">
+    <div>
+      <p class="kicker">Our work</p>
+      <h2 class="sec-title">Whirker</h2>
+      <p>A hiring platform for South African trades, drivers and general workers. Workers build a free worker pass, past employers confirm work history, and companies find checked people near them. Designed, built and run by Blackstone Tech.</p>
+      <ul class="meta"><li>Web platform</li><li>Live</li><li>2026</li></ul>
+      <a class="btn" href="https://whirker.co.za" target="_blank" rel="noopener">Visit whirker.co.za <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font:600 19px "Inter Tight",sans-serif;letter-spacing:-.01em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--ink2);max-width:60ch}
+@media(max-width:900px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq" style="padding-top:0">
+  <div class="wrap" style="padding-top:clamp(64px,9vw,120px)">
+    <div>
+      <p class="kicker">FAQ</p>
+      <h2 class="sec-title">Questions owners ask us.</h2>
+    </div>
+    <div>
+      <details><summary>Is the demo really free?</summary><p>Yes. We design your homepage from your Facebook page and logo. If you like it, we quote to build the full site. If not, you owe nothing.</p></details>
+      <details><summary>What does a website cost?</summary><p>Every business needs something different, so after the demo we give you one fixed quote for exactly what you want. No surprises later.</p></details>
+      <details><summary>How long does it take?</summary><p>Your demo is usually ready within about 3 working days. The full site follows once you've signed off on the design and content.</p></details>
+      <details><summary>Do you work outside South Africa?</summary><p>Yes. We work online with businesses anywhere.</p></details>
+      <details><summary>Can you add AI to the website I already have?</summary><p>Yes. We can add an assistant that answers questions and captures enquiries to most existing websites.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--blue2)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.cta h2{font-size:clamp(38px,5vw,60px)}
+.cta .lead{color:var(--ink2);margin:20px 0 26px;max-width:42ch}
+.form{background:#fff;border-radius:var(--r);padding:clamp(24px,3vw,36px);box-shadow:0 30px 60px -30px rgba(15,30,60,.25);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:16px Inter,sans-serif;color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;width:100%}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px var(--blue2)}
+.form .btn{justify-content:center;width:100%;border:0;cursor:pointer}
+.small{font-size:14px;color:var(--ink2)}
+@media(max-width:900px){.cta .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){.form{grid-template-columns:1fr}}
+</style>
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Free demo</p>
+      <h2>See your new website before you pay.</h2>
+      <p class="lead">Tell us about your business. We'll design your homepage and send you a private preview link, free and with no obligation.</p>
+      <p class="small">Prefer email? <a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a></p>
+    </div>
+    <form class="form" action="https://formsubmit.co/admin@blackstone-tech.co.za" method="POST">
+      <input type="hidden" name="_subject" value="New free demo request: blackstone-tech.co.za">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://www.blackstone-tech.co.za/thanks.html">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Business name<input type="text" name="Business" required autocomplete="organization"></label>
+      <label>What do you need?
+        <select name="Need" required>
+          <option>Free homepage demo</option><option>New website</option><option>AI assistant / automation</option><option>Web or mobile app</option><option>Something else</option>
+        </select>
+      </label>
+      <label class="full">Facebook, Instagram or current website <span style="font-weight:400;color:var(--ink2)">(optional)</span><input type="text" name="Link" placeholder="Paste a link"></label>
+      <label class="full">Tell us about your business<textarea name="Message" required placeholder="What you do, where you work, anything you'd like on the site"></textarea></label>
+      <button type="submit" class="btn btn-main full">Request my free demo <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{padding:56px 0 40px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-start}
+footer img{height:30px;width:auto}
+footer p{margin:12px 0 0;color:var(--ink2);font-size:15px;max-width:36ch}
+footer nav{display:flex;flex-wrap:wrap;gap:22px;font-size:15px}
+footer nav a{text-decoration:none;color:var(--ink2)}
+footer nav a:hover{color:var(--ink)}
+.copy{width:100%;color:#8a93a3;font-size:13px;margin-top:12px}
+</style>
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="logo-cropped.png" alt="Blackstone Tech" width="748" height="150">
+      <p>Websites, web apps and AI assistants for growing businesses. Based in South Africa, working worldwide.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a><a href="#process">How it works</a><a href="#work">Work</a><a href="#faq">FAQ</a>
+      <a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a>
+      <a href="https://www.facebook.com/61587165462459" target="_blank" rel="noopener">Facebook</a>
     </nav>
+    <div class="copy">© 2026 Blackstone Tech</div>
+  </div>
+</footer>
 
-    <!-- Mobile menu -->
-    <div class="mobile-menu">
-        <a href="#services"><span>Services</span><span class="idx">01</span></a>
-        <a href="#process"><span>Process</span><span class="idx">02</span></a>
-        <a href="#work"><span>Work</span><span class="idx">03</span></a>
-        <a href="#faq"><span>FAQ</span><span class="idx">04</span></a>
-        <a href="#contact" class="btn btn-primary">Get your free demo</a>
-    </div>
-
-    <!-- Hero -->
-    <section class="hero" id="top">
-        <canvas id="network-canvas"></canvas>
-        <div class="hero-aura a1"></div>
-        <div class="hero-aura a2"></div>
-        <div class="hero-watermark" aria-hidden="true">BLACKSTONE</div>
-        <div class="hero-inner">
-            <div class="hero-top">
-                <div class="hero-meta">WEB &amp; AI STUDIO<br><strong>South Africa · Working worldwide</strong></div>
-                <div class="hero-meta">[ WEBSITES · AI · APPS ]</div>
-            </div>
-            <h1>
-                <span class="line"><span>Websites &amp; AI</span></span>
-                <span class="line"><span class="grad">for businesses</span></span>
-                <span class="line"><span>ready to <span class="accent-word">grow.</span></span></span>
-            </h1>
-            <div class="hero-bottom">
-                <p class="hero-sub">
-                    We design and build fast, professional websites, web apps and AI assistants for small and growing businesses. See your new homepage <strong>before you pay anything</strong>. <a href="#process">Here's how it works</a>.
-                </p>
-                <div class="hero-actions">
-                    <a href="#contact" class="btn btn-primary">
-                        Get your free demo
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-                    </a>
-                    <a href="#work" class="btn btn-ghost">See our work</a>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-cue"><span>Scroll</span><div class="bar"></div></div>
-    </section>
-
-    <!-- Marquee -->
-    <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-            <span>Websites</span><span>AI Assistants</span><span>Web Apps</span><span>Automation</span><span>Online Booking</span><span>Hosting &amp; Care</span>
-            <span>Websites</span><span>AI Assistants</span><span>Web Apps</span><span>Automation</span><span>Online Booking</span><span>Hosting &amp; Care</span>
-        </div>
-    </div>
-
-    <!-- Manifesto -->
-    <section class="manifesto">
-        <div class="manifesto-inner">
-            <p id="manifesto-text">Too many good businesses live only on Facebook and WhatsApp. We give them a <span class="accent">proper</span> home online: fast, professional, and working for them even after hours.</p>
-        </div>
-    </section>
-
-    <!-- Services -->
-    <section id="services" class="section">
-        <div class="section-head reveal">
-            <span class="label">What We Do</span>
-            <h2 class="section-title">Services</h2>
-            <p class="section-sub">Everything your business needs online, designed and built by one team.</p>
-        </div>
-        <div class="svc-list">
-            <div class="svc-row reveal">
-                <div class="svc-num">001</div>
-                <div class="svc-main">
-                    <div class="svc-title">Websites</div>
-                    <div class="svc-desc">Professional, mobile-first websites that load fast, show up on Google and turn visitors into enquiries.
-                        <ul class="svc-tags"><li>Mobile-first</li><li>Google-ready</li><li>Enquiry forms</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-            <div class="svc-row reveal">
-                <div class="svc-num">002</div>
-                <div class="svc-main">
-                    <div class="svc-title">AI Assistants &amp; Automation</div>
-                    <div class="svc-desc">An assistant on your website or WhatsApp that answers common questions, captures leads and books appointments, plus automations for quotes, follow-ups and reviews.
-                        <ul class="svc-tags"><li>Website chat</li><li>WhatsApp</li><li>Lead capture</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-            <div class="svc-row reveal">
-                <div class="svc-num">003</div>
-                <div class="svc-main">
-                    <div class="svc-title">Web Apps, Mobile Apps &amp; Platforms</div>
-                    <div class="svc-desc">Custom platforms, portals and dashboards built around how your business works, like Whirker, the hiring platform we built and run.
-                        <ul class="svc-tags"><li>Custom software</li><li>Client portals</li><li>Mobile apps</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-            <div class="svc-row reveal">
-                <div class="svc-num">004</div>
-                <div class="svc-main">
-                    <div class="svc-title">Hosting &amp; Care</div>
-                    <div class="svc-desc">We host, update and look after your site, so it stays fast, secure and up to date.
-                        <ul class="svc-tags"><li>Hosting</li><li>Updates</li><li>Changes on request</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-        </div>
-    </section>
-
-    <!-- Process -->
-    <section id="process" class="section" style="background: var(--bg-2);">
-        <div class="section-head reveal">
-            <span class="label">How It Works</span>
-            <h2 class="section-title">The Process</h2>
-            <p class="section-sub">You see real work first and decide after. No obligation.</p>
-        </div>
-        <div class="proc-grid proc-4">
-            <div class="proc-card reveal"><span class="proc-num">STEP 01</span><h3>Free demo</h3><p>Tell us about your business. We design your homepage from your Facebook page and logo, free.</p><span class="ghost">01</span></div>
-            <div class="proc-card reveal" data-delay="1"><span class="proc-num">STEP 02</span><h3>Fixed quote</h3><p>Like the demo? We agree on the pages and features and give you one fixed quote.</p><span class="ghost">02</span></div>
-            <div class="proc-card reveal" data-delay="2"><span class="proc-num">STEP 03</span><h3>Build</h3><p>We build the full site and you review it on a private preview link before anything goes live.</p><span class="ghost">03</span></div>
-            <div class="proc-card reveal"><span class="proc-num">STEP 04</span><h3>Launch &amp; care</h3><p>We put it live on your domain, then host and look after it. Add AI tools whenever you're ready.</p><span class="ghost">04</span></div>
-        </div>
-    </section>
-
-    <!-- Work -->
-    <section id="work" class="section">
-        <div class="section-head reveal">
-            <span class="label">Our Work</span>
-            <h2 class="section-title">Built by Blackstone</h2>
-            <p class="section-sub">We build and run our own products, so we build yours the same way.</p>
-        </div>
-        <div class="work-item reveal">
-            <div class="work-visual" style="background-image:url('whirker-mockup.jpeg');"></div>
-            <div class="work-info">
-                <div class="work-meta"><span>Hiring Platform · Live</span><span class="yr">2026</span></div>
-                <h3>Whirker</h3>
-                <p>A hiring platform for South African trades, drivers and general workers. Workers build a free worker pass, past employers confirm work history, and companies find checked people near them. Designed, built and run by Blackstone Tech.</p>
-                <a href="https://whirker.co.za" class="work-link" target="_blank" rel="noopener">Visit whirker.co.za <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="section" style="padding-top:0;">
-        <div class="section-head reveal">
-            <span class="label">FAQ</span>
-            <h2 class="section-title">Questions</h2>
-        </div>
-        <div class="faq-list">
-            <details class="faq-item reveal"><summary>Is the demo really free?</summary><p>Yes. We design your homepage from your Facebook page and logo. If you like it, we quote to build the full site. If not, you owe nothing.</p></details>
-            <details class="faq-item reveal"><summary>What does a website cost?</summary><p>Every business needs something different, so after the demo we give you one fixed quote for exactly what you want. No surprises later.</p></details>
-            <details class="faq-item reveal"><summary>How long does it take?</summary><p>Your demo is usually ready within about 3 working days. The full site follows once you've signed off on the design and content.</p></details>
-            <details class="faq-item reveal"><summary>Do you work with businesses outside South Africa?</summary><p>Yes. We work online with businesses anywhere.</p></details>
-            <details class="faq-item reveal"><summary>Can you add AI to the website I already have?</summary><p>Yes. We can add an assistant that answers questions and captures enquiries to most existing websites.</p></details>
-        </div>
-    </section>
-
-    <!-- CTA + Contact -->
-    <section id="contact" class="cta">
-        <div class="cta-aura"></div>
-        <div class="cta-inner reveal">
-            <span class="label" style="justify-content:center; margin-bottom:1.6rem;">Free Demo</span>
-            <h2>See your new website<br><span class="it">before you pay.</span></h2>
-            <p>Tell us about your business. We'll design your homepage and send you a private preview link, free and with no obligation.</p>
-            <form class="contact-form" action="https://formsubmit.co/admin@blackstone-tech.co.za" method="POST" name="contact-form">
-                <input type="hidden" name="_subject" value="New free demo request: blackstone-tech.co.za">
-                <input type="hidden" name="_template" value="table">
-                <input type="hidden" name="_next" value="https://www.blackstone-tech.co.za/thanks.html">
-                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-                <label>Your name
-                    <input type="text" name="Name" placeholder="Full name" required autocomplete="name">
-                </label>
-                <label>Email address
-                    <input type="email" name="email" placeholder="you@business.com" required autocomplete="email">
-                </label>
-                <label>Business name
-                    <input type="text" name="Business" placeholder="e.g. Vaal Plumbing" required autocomplete="organization">
-                </label>
-                <label>Facebook, Instagram or current website
-                    <input type="text" name="Link" placeholder="Paste a link (optional)">
-                </label>
-                <label>What do you need?
-                    <select name="Need" required>
-                        <option value="Free homepage demo">Free homepage demo</option>
-                        <option value="New website">New website</option>
-                        <option value="AI assistant / automation">AI assistant / automation</option>
-                        <option value="Web or mobile app">Web or mobile app</option>
-                        <option value="Something else">Something else</option>
-                    </select>
-                </label>
-                <label>Tell us about your business
-                    <textarea name="Message" placeholder="What you do, where you work, anything you'd like on the site" required></textarea>
-                </label>
-                <button type="submit" class="btn btn-primary">
-                    Request my free demo
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                </button>
-            </form>
-            <p class="form-note">Prefer email? <a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a></p>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-grid">
-            <div>
-                <picture>
-                    <source srcset="logo-cropped.webp" type="image/webp">
-                    <img class="footer-logo" src="logo-cropped.png" alt="Blackstone Tech logo" width="748" height="150">
-                </picture>
-                <p class="footer-desc">Websites, web apps and AI assistants for growing businesses. Based in South Africa, working worldwide.</p>
-                <div class="footer-social">
-                    <a href="https://www.facebook.com/61587165462459" class="social-icon" aria-label="Blackstone Tech on Facebook" target="_blank" rel="noopener">f</a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h4>Services</h4>
-                <ul>
-                    <li><a href="#services">Websites</a></li>
-                    <li><a href="#services">AI Assistants</a></li>
-                    <li><a href="#services">Web &amp; Mobile Apps</a></li>
-                    <li><a href="#services">Hosting &amp; Care</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Company</h4>
-                <ul>
-                    <li><a href="#work">Work</a></li>
-                    <li><a href="#process">Process</a></li>
-                    <li><a href="#faq">FAQ</a></li>
-                    <li><a href="#contact">Free demo</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contact</h4>
-                <ul>
-                    <li><a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <span>&copy; 2026 Blackstone Tech — All rights reserved</span>
-            <span>Building the future, one pixel at a time</span>
-        </div>
-        <div class="footer-watermark" aria-hidden="true">BLACKSTONE</div>
-    </footer>
-
-    <script>
-        // ===== Network canvas =====
-        const canvas = document.getElementById('network-canvas');
-        const preloader = document.querySelector('.preloader');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        let mouse = { x: null, y: null, radius: 150 };
-
-        function setCanvasSize() {
-            canvas.width = window.innerWidth;
-            canvas.height = document.querySelector('.hero').offsetHeight;
-            mouse.radius = window.innerWidth < 768 ? 80 : 150;
-        }
-        setCanvasSize();
-        window.addEventListener('resize', () => { setCanvasSize(); init(); });
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 1.6 + 0.6;
-                this.baseX = this.x; this.baseY = this.y;
-                this.density = Math.random() * 30 + 1;
-                this.vx = Math.random() * 0.3 - 0.15;
-                this.vy = Math.random() * 0.3 - 0.15;
-            }
-            draw() {
-                ctx.fillStyle = 'rgba(180, 200, 220, 0.45)';
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fill();
-            }
-            update() {
-                let dx = mouse.x - this.x, dy = mouse.y - this.y;
-                let distance = Math.sqrt(dx*dx + dy*dy);
-                let force = (mouse.radius - distance) / mouse.radius;
-                if (distance < mouse.radius) {
-                    this.x -= (dx / distance) * force * this.density * 0.6;
-                    this.y -= (dy / distance) * force * this.density * 0.6;
-                } else {
-                    if (this.x !== this.baseX) this.x -= (this.x - this.baseX) / 12;
-                    if (this.y !== this.baseY) this.y -= (this.y - this.baseY) / 12;
-                }
-                this.baseX += this.vx; this.baseY += this.vy;
-                if (this.baseX < 0 || this.baseX > canvas.width) this.vx *= -1;
-                if (this.baseY < 0 || this.baseY > canvas.height) this.vy *= -1;
-            }
-        }
-        function init() {
-            particles = [];
-            const area = canvas.width * canvas.height;
-            const density = window.innerWidth < 768 ? 42000 : 17000;
-            const n = Math.max(18, Math.round(area / density));
-            for (let i = 0; i < n; i++) particles.push(new Particle());
-        }
-        init();
-        function connect() {
-            for (let a = 0; a < particles.length; a++) {
-                for (let b = a; b < particles.length; b++) {
-                    let dx = particles[a].x - particles[b].x;
-                    let dy = particles[a].y - particles[b].y;
-                    let d = Math.sqrt(dx*dx + dy*dy);
-                    if (d < 130) {
-                        ctx.strokeStyle = `rgba(120, 160, 200, ${(1 - d/130) * 0.22})`;
-                        ctx.lineWidth = 1;
-                        ctx.beginPath();
-                        ctx.moveTo(particles[a].x, particles[a].y);
-                        ctx.lineTo(particles[b].x, particles[b].y);
-                        ctx.stroke();
-                    }
-                }
-            }
-        }
-        function animate() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            for (const p of particles) { p.update(); p.draw(); }
-            connect();
-            requestAnimationFrame(animate);
-        }
-        if (!prefersReducedMotion) { animate(); }
-        else { for (const p of particles) p.draw(); connect(); }
-
-        window.addEventListener('mousemove', (e) => { mouse.x = e.x; mouse.y = e.y; });
-        window.addEventListener('mouseout', () => { mouse.x = null; mouse.y = null; });
-
-        // ===== Preloader counter =====
-        const pcVal = document.querySelector('.pc-val');
-        let pcStart = null;
-        function pcStep(t) {
-            if (!pcStart) pcStart = t;
-            const p = Math.min((t - pcStart) / 1600, 1);
-            if (pcVal) pcVal.textContent = String(Math.round(p * 100)).padStart(3, '0');
-            if (p < 1) requestAnimationFrame(pcStep);
-        }
-        if (!prefersReducedMotion) requestAnimationFrame(pcStep);
-        window.addEventListener('load', () => {
-            if (!preloader) return;
-            const delay = window.innerWidth < 768 ? 200 : 600;
-            setTimeout(() => preloader.classList.add('fade-out'), delay);
-        });
-
-        // ===== Custom cursor =====
-        const cursor = document.querySelector('.cursor');
-        const ring = document.querySelector('.cursor-ring');
-        const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-        if (fine) {
-            let cx=0, cy=0, rx=0, ry=0;
-            document.addEventListener('mousemove', (e) => {
-                cx = e.clientX; cy = e.clientY;
-                cursor.style.transform = `translate(${cx}px, ${cy}px) translate(-50%,-50%)`;
-            });
-            (function ringFollow(){
-                rx += (cx-rx)*0.16; ry += (cy-ry)*0.16;
-                ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`;
-                requestAnimationFrame(ringFollow);
-            })();
-            document.querySelectorAll('a, button, .svc-row, .work-visual, input, textarea, .proc-card').forEach(el => {
-                el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-                el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-            });
-        }
-
-        // ===== Nav scroll + progress bar =====
-        const nav = document.querySelector('nav');
-        const progress = document.querySelector('.progress-bar');
-        function onScroll() {
-            nav.classList.toggle('scrolled', window.scrollY > 50);
-            const h = document.documentElement.scrollHeight - window.innerHeight;
-            progress.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
-        }
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
-
-        // ===== Reveal observer =====
-        const reveals = document.querySelectorAll('.reveal');
-        if ('IntersectionObserver' in window) {
-            const io = new IntersectionObserver((entries) => {
-                entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('active'); io.unobserve(e.target); } });
-            }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
-            reveals.forEach(el => io.observe(el));
-        } else { reveals.forEach(el => el.classList.add('active')); }
-
-        // ===== Manifesto word highlight on scroll =====
-        const mText = document.getElementById('manifesto-text');
-        if (mText && 'IntersectionObserver' in window) {
-            const raw = mText.innerHTML;
-            // wrap plain words while preserving the accent span
-            const tmp = document.createElement('div'); tmp.innerHTML = raw;
-            const out = [];
-            tmp.childNodes.forEach(node => {
-                if (node.nodeType === 3) {
-                    node.textContent.split(/(\s+)/).forEach(tok => {
-                        if (tok.trim()) out.push(`<span class="mw">${tok}</span>`);
-                        else out.push(tok);
-                    });
-                } else {
-                    out.push(`<span class="mw">${node.outerHTML}</span>`);
-                }
-            });
-            mText.innerHTML = out.join('');
-            const words = mText.querySelectorAll('.mw');
-            const lit = () => {
-                const vh = window.innerHeight;
-                words.forEach(w => {
-                    const r = w.getBoundingClientRect();
-                    if (r.top < vh * 0.72) w.classList.add('lit');
-                });
-            };
-            window.addEventListener('scroll', lit, { passive: true });
-            lit();
-        }
-
-        // ===== Stat counters =====
-        const counters = document.querySelectorAll('.stat-num');
-        const runCounter = (el) => {
-            const target = parseInt(el.dataset.count, 10);
-            const suffix = el.dataset.suffix || '';
-            const start = performance.now();
-            const step = (now) => {
-                const p = Math.min((now - start) / 1700, 1);
-                const eased = 1 - Math.pow(1 - p, 3);
-                el.textContent = Math.round(eased * target) + suffix;
-                if (p < 1) requestAnimationFrame(step);
-            };
-            requestAnimationFrame(step);
-        };
-        if ('IntersectionObserver' in window && !prefersReducedMotion) {
-            const co = new IntersectionObserver((entries) => {
-                entries.forEach(e => { if (e.isIntersecting) { runCounter(e.target); co.unobserve(e.target); } });
-            }, { threshold: 0.5 });
-            counters.forEach(el => co.observe(el));
-        } else { counters.forEach(el => el.textContent = el.dataset.count + (el.dataset.suffix || '')); }
-
-        // ===== Smooth scroll =====
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', function(e) {
-                const href = this.getAttribute('href');
-                if (href === '#') return;
-                const t = document.querySelector(href);
-                if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-            });
-        });
-
-        // ===== Mobile menu =====
-        const navToggle = document.querySelector('.nav-toggle');
-        const mobileMenu = document.querySelector('.mobile-menu');
-        if (navToggle && mobileMenu) {
-            const close = () => { mobileMenu.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); document.body.style.overflow=''; };
-            navToggle.addEventListener('click', () => {
-                const open = mobileMenu.classList.toggle('open');
-                navToggle.setAttribute('aria-expanded', String(open));
-                document.body.style.overflow = open ? 'hidden' : '';
-            });
-            mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', close));
-        }
-    </script>
+<script>
+{const n=document.getElementById('nav');const f=()=>n.classList.toggle('scrolled',scrollY>8);addEventListener('scroll',f,{passive:true});f();}
+</script>
 </body>
 </html>
