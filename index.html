@@ -275,7 +275,20 @@ details p{margin:0 0 22px;color:var(--ink2);max-width:60ch}
 .form label{display:grid;gap:7px;font-size:14px;color:var(--ink2)}
 .form .full{grid-column:1/-1}
 .form input,.form select,.form textarea{font:16px Geist,sans-serif;color:var(--ink);background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:12px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
-.form select option{background:#16161a}
+.form select{appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:44px;background:rgba(255,255,255,.03) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23a1a1aa' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center}
+.form select:hover{border-color:rgba(255,255,255,.24)}
+.form select option{background:#16161a;color:var(--ink)}
+@supports (appearance:base-select){
+.form select,.form select::picker(select){appearance:base-select}
+.form select::picker-icon{display:none}
+.form select::picker(select){background:#17171b;border:1px solid var(--line2);border-radius:14px;padding:6px;margin-top:6px;box-shadow:0 24px 60px -20px rgba(0,0,0,.8);opacity:0;transform:translateY(-4px);transition:opacity .18s,transform .18s,overlay .18s allow-discrete,display .18s allow-discrete}
+.form select:open::picker(select){opacity:1;transform:none}
+@starting-style{.form select:open::picker(select){opacity:0;transform:translateY(-4px)}}
+.form select option{background:transparent;padding:11px 12px;border-radius:9px;font-size:15px;color:var(--ink2);transition:background .15s,color .15s}
+.form select option:hover,.form select option:focus-visible{background:rgba(255,255,255,.06);color:var(--ink);outline:none}
+.form select option:checked{background:rgba(75,141,240,.16);color:var(--ink)}
+.form select option::checkmark{content:"✓";color:var(--blue);order:1;margin-left:auto}
+}
 .form textarea{min-height:120px;resize:vertical}
 .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(75,141,240,.18)}
 .form .btn{justify-content:center;width:100%}
