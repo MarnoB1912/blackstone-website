@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blackstone Tech | Premium Web & App Development Company</title>
-    <meta name="description" content="Blackstone Tech is a premium web and app development company building high-performance websites, mobile apps, and custom software for modern businesses.">
+    <title>Blackstone Tech | Websites &amp; AI for Growing Businesses</title>
+    <meta name="description" content="Blackstone Tech designs and builds professional websites, web apps and AI assistants for small and growing businesses in South Africa and worldwide. Get a free homepage demo before you pay.">
     <link rel="canonical" href="https://www.blackstone-tech.co.za/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="icon" href="https://www.blackstone-tech.co.za/logo.png" type="image/png">
-    <meta property="og:title" content="Blackstone Tech | Premium Web & App Development in South Africa">
-    <meta property="og:description" content="Blackstone Tech is a South Africa-based software development company delivering premium web and mobile experiences for ambitious teams.">
+    <meta property="og:title" content="Blackstone Tech | Websites &amp; AI for Growing Businesses">
+    <meta property="og:description" content="Professional websites, web apps and AI assistants for small and growing businesses. Get a free homepage demo before you pay.">
     <meta property="og:url" content="https://www.blackstone-tech.co.za/">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://www.blackstone-tech.co.za/vision-mockup.png">
+    <meta property="og:image" content="https://www.blackstone-tech.co.za/whirker-mockup.jpeg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blackstone Tech | Premium Web & App Development in South Africa">
-    <meta name="twitter:description" content="Blackstone Tech is a South Africa-based software development company delivering premium web and mobile experiences for ambitious teams.">
-    <meta name="twitter:image" content="https://www.blackstone-tech.co.za/vision-mockup.png">
+    <meta name="twitter:title" content="Blackstone Tech | Websites &amp; AI for Growing Businesses">
+    <meta name="twitter:description" content="Professional websites, web apps and AI assistants for small and growing businesses. Get a free homepage demo before you pay.">
+    <meta name="twitter:image" content="https://www.blackstone-tech.co.za/whirker-mockup.jpeg">
     <link rel="preload" as="image" href="https://www.blackstone-tech.co.za/logo.webp">
     <meta name="theme-color" content="#08080A">
     <!-- TODO: Add your Google Search Console verification meta tag (or verify via DNS) once you have the code. -->
@@ -29,7 +29,7 @@
   "name": "Blackstone Tech",
   "alternateName": ["Blackstone", "Blackstone-Tech"],
   "url": "https://www.blackstone-tech.co.za",
-  "logo": "https://www.blackstone-tech.co.za/Blackstone%20logo%20-%20Black.png",
+  "logo": "https://www.blackstone-tech.co.za/logo.png",
   "sameAs": []
 }
 </script>
@@ -603,31 +603,27 @@
             .contact-form { padding: 1.6rem; }
             .hero-watermark { font-size: 30vw; }
         }
+        .proc-4 { grid-template-columns: repeat(4, 1fr); }
+        @media (max-width: 1024px) { .proc-4 { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .proc-4 { grid-template-columns: 1fr; } }
+        .faq-list { max-width: 900px; margin: 0 auto; border-top: 1px solid var(--line); }
+        .faq-item { border-bottom: 1px solid var(--line); padding: 1.4rem 0.2rem; }
+        .faq-item summary { cursor: pointer; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item summary::after { content: '+'; color: var(--accent); font-family: var(--mono); transition: transform 0.3s var(--ease); }
+        .faq-item[open] summary::after { transform: rotate(45deg); }
+        .faq-item p { color: var(--ink-dim); margin-top: 0.9rem; line-height: 1.7; max-width: 70ch; }
+        .contact-form select { width: 100%; background: transparent; color: var(--ink); border: 0; border-bottom: 1px solid var(--line); padding: 0.8rem 0; font: inherit; }
+        .contact-form select option { background: var(--bg); color: var(--ink); }
+        .form-note { margin-top: 1.4rem; font-size: 0.85rem; color: var(--ink-dim); }
+        .form-note a { color: var(--accent-2); }
     </style>
-    <!-- TODO: Replace G-XXXXXXXXXX with your Google Analytics 4 Measurement ID -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-XXXXXXXXXX');
-    </script>
 </head>
 <body>
     <div class="grain"></div>
     <div class="progress-bar"></div>
     <div class="cursor-ring"></div>
     <div class="cursor"></div>
-
-    <!-- Preloader -->
-    <div class="preloader">
-        <picture>
-            <source srcset="logo-cropped.webp" type="image/webp">
-            <img class="preloader-logo" src="logo-cropped.png" alt="Blackstone Tech logo" width="748" height="150">
-        </picture>
-        <div class="pre-line"></div>
-        <div class="pre-counter">LOADING <span class="pc-val">000</span></div>
-    </div>
 
     <!-- Navigation -->
     <nav>
@@ -642,9 +638,9 @@
                 <li><a href="#services"><span class="idx">01</span>Services</a></li>
                 <li><a href="#process"><span class="idx">02</span>Process</a></li>
                 <li><a href="#work"><span class="idx">03</span>Work</a></li>
-                <li><a href="https://blackstone-os.marno-botha-4269.chatgpt.site/dashboard/" aria-label="Sign in to Blackstone OS">OS Login</a></li>
+                <li><a href="#faq"><span class="idx">04</span>FAQ</a></li>
             </ul>
-            <a href="#contact" class="nav-cta desktop">Start a Project</a>
+            <a href="#contact" class="nav-cta desktop">Free demo</a>
             <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -656,9 +652,8 @@
         <a href="#services"><span>Services</span><span class="idx">01</span></a>
         <a href="#process"><span>Process</span><span class="idx">02</span></a>
         <a href="#work"><span>Work</span><span class="idx">03</span></a>
-        <a href="#contact"><span>Contact</span><span class="idx">04</span></a>
-        <a href="https://blackstone-os.marno-botha-4269.chatgpt.site/dashboard/" aria-label="Sign in to Blackstone OS"><span>OS Login</span><span class="idx">↗</span></a>
-        <a href="#contact" class="btn btn-primary">Start a Project</a>
+        <a href="#faq"><span>FAQ</span><span class="idx">04</span></a>
+        <a href="#contact" class="btn btn-primary">Get your free demo</a>
     </div>
 
     <!-- Hero -->
@@ -669,24 +664,24 @@
         <div class="hero-watermark" aria-hidden="true">BLACKSTONE</div>
         <div class="hero-inner">
             <div class="hero-top">
-                <div class="hero-meta">SOFTWARE ENGINEERING<br><strong>Studio · Est. South Africa</strong></div>
-                <div class="hero-meta">[ WEB · MOBILE · CLOUD ]</div>
+                <div class="hero-meta">WEB &amp; AI STUDIO<br><strong>South Africa · Working worldwide</strong></div>
+                <div class="hero-meta">[ WEBSITES · AI · APPS ]</div>
             </div>
             <h1>
-                <span class="line"><span>Engineering</span></span>
-                <span class="line"><span class="grad">digital products</span></span>
-                <span class="line"><span>built to <span class="accent-word">endure.</span></span></span>
+                <span class="line"><span>Websites &amp; AI</span></span>
+                <span class="line"><span class="grad">for businesses</span></span>
+                <span class="line"><span>ready to <span class="accent-word">grow.</span></span></span>
             </h1>
             <div class="hero-bottom">
                 <p class="hero-sub">
-                    Blackstone Tech is a South Africa–based software partner crafting premium web and app experiences for brands that demand excellence. <a href="#services">Explore services</a> or <a href="#contact">start a project</a>.
+                    We design and build fast, professional websites, web apps and AI assistants for small and growing businesses. See your new homepage <strong>before you pay anything</strong>. <a href="#process">Here's how it works</a>.
                 </p>
                 <div class="hero-actions">
                     <a href="#contact" class="btn btn-primary">
-                        Start a Project
+                        Get your free demo
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
                     </a>
-                    <a href="#work" class="btn btn-ghost">View Work</a>
+                    <a href="#work" class="btn btn-ghost">See our work</a>
                 </div>
             </div>
         </div>
@@ -696,15 +691,15 @@
     <!-- Marquee -->
     <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
-            <span>Web Development</span><span>Mobile Apps</span><span>UI / UX Design</span><span>Cloud Infrastructure</span><span>Digital Strategy</span><span>Custom Software</span>
-            <span>Web Development</span><span>Mobile Apps</span><span>UI / UX Design</span><span>Cloud Infrastructure</span><span>Digital Strategy</span><span>Custom Software</span>
+            <span>Websites</span><span>AI Assistants</span><span>Web Apps</span><span>Automation</span><span>Online Booking</span><span>Hosting &amp; Care</span>
+            <span>Websites</span><span>AI Assistants</span><span>Web Apps</span><span>Automation</span><span>Online Booking</span><span>Hosting &amp; Care</span>
         </div>
     </div>
 
     <!-- Manifesto -->
     <section class="manifesto">
         <div class="manifesto-inner">
-            <p id="manifesto-text">We build software the way it should be built — <span class="accent">precise</span>, durable, and uncompromising. Every product we ship is engineered to perform under pressure and to last well beyond launch.</p>
+            <p id="manifesto-text">Too many good businesses live only on Facebook and WhatsApp. We give them a <span class="accent">proper</span> home online: fast, professional, and working for them even after hours.</p>
         </div>
     </section>
 
@@ -712,16 +707,16 @@
     <section id="services" class="section">
         <div class="section-head reveal">
             <span class="label">What We Do</span>
-            <h2 class="section-title">Capabilities</h2>
-            <p class="section-sub">From first concept to long-term care — a full-stack studio delivering every layer of your digital product.</p>
+            <h2 class="section-title">Services</h2>
+            <p class="section-sub">Everything your business needs online, designed and built by one team.</p>
         </div>
         <div class="svc-list">
             <div class="svc-row reveal">
                 <div class="svc-num">001</div>
                 <div class="svc-main">
-                    <div class="svc-title">Mobile App Development</div>
-                    <div class="svc-desc">Native iOS, Android, and cross-platform applications built with cutting-edge technology and meticulous attention to detail — engineered for performance, scale, and a flawless user experience.
-                        <ul class="svc-tags"><li>Native &amp; Cross-Platform</li><li>UI/UX Excellence</li><li>App Store Optimization</li></ul>
+                    <div class="svc-title">Websites</div>
+                    <div class="svc-desc">Professional, mobile-first websites that load fast, show up on Google and turn visitors into enquiries.
+                        <ul class="svc-tags"><li>Mobile-first</li><li>Google-ready</li><li>Enquiry forms</li></ul>
                     </div>
                 </div>
                 <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -729,9 +724,9 @@
             <div class="svc-row reveal">
                 <div class="svc-num">002</div>
                 <div class="svc-main">
-                    <div class="svc-title">Web Development</div>
-                    <div class="svc-desc">High-performance websites and web applications that combine stunning design with flawless functionality, optimized for speed and discoverability.
-                        <ul class="svc-tags"><li>Responsive Design</li><li>Fast Performance</li><li>SEO Optimized</li></ul>
+                    <div class="svc-title">AI Assistants &amp; Automation</div>
+                    <div class="svc-desc">An assistant on your website or WhatsApp that answers common questions, captures leads and books appointments, plus automations for quotes, follow-ups and reviews.
+                        <ul class="svc-tags"><li>Website chat</li><li>WhatsApp</li><li>Lead capture</li></ul>
                     </div>
                 </div>
                 <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -739,9 +734,9 @@
             <div class="svc-row reveal">
                 <div class="svc-num">003</div>
                 <div class="svc-main">
-                    <div class="svc-title">UI / UX Design</div>
-                    <div class="svc-desc">User-centric design that creates memorable experiences and drives meaningful engagement with your audience, grounded in research and validated through prototypes.
-                        <ul class="svc-tags"><li>User Research</li><li>Prototypes</li><li>Design Systems</li></ul>
+                    <div class="svc-title">Web Apps, Mobile Apps &amp; Platforms</div>
+                    <div class="svc-desc">Custom platforms, portals and dashboards built around how your business works, like Whirker, the hiring platform we built and run.
+                        <ul class="svc-tags"><li>Custom software</li><li>Client portals</li><li>Mobile apps</li></ul>
                     </div>
                 </div>
                 <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -749,29 +744,9 @@
             <div class="svc-row reveal">
                 <div class="svc-num">004</div>
                 <div class="svc-main">
-                    <div class="svc-title">Backend &amp; Infrastructure</div>
-                    <div class="svc-desc">Robust, scalable backend architecture that powers your applications with reliability and security — from API design to cloud deployment.
-                        <ul class="svc-tags"><li>API Development</li><li>Cloud Infrastructure</li><li>Database Design</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-            <div class="svc-row reveal">
-                <div class="svc-num">005</div>
-                <div class="svc-main">
-                    <div class="svc-title">Digital Strategy</div>
-                    <div class="svc-desc">Strategic consulting to align technology with your business goals and create sustainable competitive advantages.
-                        <ul class="svc-tags"><li>Technology Roadmap</li><li>Market Analysis</li><li>Growth Strategy</li></ul>
-                    </div>
-                </div>
-                <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-            </div>
-            <div class="svc-row reveal">
-                <div class="svc-num">006</div>
-                <div class="svc-main">
-                    <div class="svc-title">Ongoing Support</div>
-                    <div class="svc-desc">Comprehensive maintenance and support to ensure your digital products remain at peak performance — proactive monitoring, regular updates, and continuous optimization long after launch.
-                        <ul class="svc-tags"><li>24/7 Monitoring</li><li>Regular Updates</li><li>Performance Optimization</li></ul>
+                    <div class="svc-title">Hosting &amp; Care</div>
+                    <div class="svc-desc">We host, update and look after your site, so it stays fast, secure and up to date.
+                        <ul class="svc-tags"><li>Hosting</li><li>Updates</li><li>Changes on request</li></ul>
                     </div>
                 </div>
                 <svg class="svc-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
@@ -782,53 +757,48 @@
     <!-- Process -->
     <section id="process" class="section" style="background: var(--bg-2);">
         <div class="section-head reveal">
-            <span class="label">How We Work</span>
+            <span class="label">How It Works</span>
             <h2 class="section-title">The Process</h2>
-            <p class="section-sub">A proven methodology that transforms ideas into exceptional digital products through collaboration and precision.</p>
+            <p class="section-sub">You see real work first and decide after. No obligation.</p>
         </div>
-        <div class="proc-grid">
-            <div class="proc-card reveal"><span class="proc-num">PHASE 01</span><h3>Discovery</h3><p>We dive deep into understanding your business, goals, and target audience to create a solid foundation.</p><span class="ghost">01</span></div>
-            <div class="proc-card reveal" data-delay="1"><span class="proc-num">PHASE 02</span><h3>Strategy</h3><p>Crafting a comprehensive roadmap that aligns technology solutions with your business objectives.</p><span class="ghost">02</span></div>
-            <div class="proc-card reveal" data-delay="2"><span class="proc-num">PHASE 03</span><h3>Design</h3><p>Creating intuitive, beautiful interfaces that users love and that reflect your brand identity.</p><span class="ghost">03</span></div>
-            <div class="proc-card reveal"><span class="proc-num">PHASE 04</span><h3>Development</h3><p>Building robust, scalable solutions using industry best practices and cutting-edge technologies.</p><span class="ghost">04</span></div>
-            <div class="proc-card reveal" data-delay="1"><span class="proc-num">PHASE 05</span><h3>Testing</h3><p>Rigorous quality assurance to ensure flawless performance across all platforms and devices.</p><span class="ghost">05</span></div>
-            <div class="proc-card reveal" data-delay="2"><span class="proc-num">PHASE 06</span><h3>Launch</h3><p>Seamless deployment and ongoing support to ensure your digital product exceeds expectations.</p><span class="ghost">06</span></div>
+        <div class="proc-grid proc-4">
+            <div class="proc-card reveal"><span class="proc-num">STEP 01</span><h3>Free demo</h3><p>Tell us about your business. We design your homepage from your Facebook page and logo, free.</p><span class="ghost">01</span></div>
+            <div class="proc-card reveal" data-delay="1"><span class="proc-num">STEP 02</span><h3>Fixed quote</h3><p>Like the demo? We agree on the pages and features and give you one fixed quote.</p><span class="ghost">02</span></div>
+            <div class="proc-card reveal" data-delay="2"><span class="proc-num">STEP 03</span><h3>Build</h3><p>We build the full site and you review it on a private preview link before anything goes live.</p><span class="ghost">03</span></div>
+            <div class="proc-card reveal"><span class="proc-num">STEP 04</span><h3>Launch &amp; care</h3><p>We put it live on your domain, then host and look after it. Add AI tools whenever you're ready.</p><span class="ghost">04</span></div>
         </div>
     </section>
 
     <!-- Work -->
     <section id="work" class="section">
         <div class="section-head reveal">
-            <span class="label">Selected Work</span>
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-sub">A showcase of our finest work — digital experiences that have helped businesses thrive and users engage.</p>
+            <span class="label">Our Work</span>
+            <h2 class="section-title">Built by Blackstone</h2>
+            <p class="section-sub">We build and run our own products, so we build yours the same way.</p>
         </div>
         <div class="work-item reveal">
-            <div class="work-visual" style="background-image:url('vision-mockup.png');"></div>
-            <div class="work-info">
-                <div class="work-meta"><span>Company Management</span><span class="yr">2025</span></div>
-                <h3>Vision</h3>
-                <p>An all-in-one company management platform giving businesses full visibility and control over operations — from sales, reporting, and finances to HR, document management, and employee oversight.</p>
-                <a href="#contact" class="work-link">Discuss a project like this <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
-            </div>
-        </div>
-        <div class="work-item flip reveal">
             <div class="work-visual" style="background-image:url('whirker-mockup.jpeg');"></div>
             <div class="work-info">
-                <div class="work-meta"><span>Hiring Platform</span><span class="yr">2025</span></div>
+                <div class="work-meta"><span>Hiring Platform · Live</span><span class="yr">2026</span></div>
                 <h3>Whirker</h3>
-                <p>A verified work and hiring platform connecting people with businesses through transparent profiles, verified experience, and clear expectations — making hiring fairer and faster.</p>
-                <a href="#contact" class="work-link">Discuss a project like this <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
+                <p>A hiring platform for South African trades, drivers and general workers. Workers build a free worker pass, past employers confirm work history, and companies find checked people near them. Designed, built and run by Blackstone Tech.</p>
+                <a href="https://whirker.co.za" class="work-link" target="_blank" rel="noopener">Visit whirker.co.za <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></a>
             </div>
         </div>
     </section>
 
-    <!-- Stats -->
-    <section class="section" style="padding-top:0;">
-        <div class="stats reveal">
-            <div class="stat"><div class="stat-num" data-count="150" data-suffix="+">0</div><div class="stat-label">Projects Delivered</div></div>
-            <div class="stat"><div class="stat-num" data-count="98" data-suffix="%">0</div><div class="stat-label">Client Satisfaction</div></div>
-            <div class="stat"><div class="stat-num" data-count="50" data-suffix="+">0</div><div class="stat-label">Happy Clients</div></div>
+    <!-- FAQ -->
+    <section id="faq" class="section" style="padding-top:0;">
+        <div class="section-head reveal">
+            <span class="label">FAQ</span>
+            <h2 class="section-title">Questions</h2>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item reveal"><summary>Is the demo really free?</summary><p>Yes. We design your homepage from your Facebook page and logo. If you like it, we quote to build the full site. If not, you owe nothing.</p></details>
+            <details class="faq-item reveal"><summary>What does a website cost?</summary><p>Every business needs something different, so after the demo we give you one fixed quote for exactly what you want. No surprises later.</p></details>
+            <details class="faq-item reveal"><summary>How long does it take?</summary><p>Your demo is usually ready within about 3 working days. The full site follows once you've signed off on the design and content.</p></details>
+            <details class="faq-item reveal"><summary>Do you work with businesses outside South Africa?</summary><p>Yes. We work online with businesses anywhere.</p></details>
+            <details class="faq-item reveal"><summary>Can you add AI to the website I already have?</summary><p>Yes. We can add an assistant that answers questions and captures enquiries to most existing websites.</p></details>
         </div>
     </section>
 
@@ -836,24 +806,44 @@
     <section id="contact" class="cta">
         <div class="cta-aura"></div>
         <div class="cta-inner reveal">
-            <span class="label" style="justify-content:center; margin-bottom:1.6rem;">Get In Touch</span>
-            <h2>Let's build something<br><span class="it">monumental.</span></h2>
-            <p>Share the story behind your project, the problems you want to solve, or the team you hope to build. We'll review your brief and respond with next steps within one business day.</p>
-            <form class="contact-form" action="mailto:admin@blackstone-tech.co.za" method="post" enctype="text/plain" name="contact-form">
-                <label>Name
+            <span class="label" style="justify-content:center; margin-bottom:1.6rem;">Free Demo</span>
+            <h2>See your new website<br><span class="it">before you pay.</span></h2>
+            <p>Tell us about your business. We'll design your homepage and send you a private preview link, free and with no obligation.</p>
+            <form class="contact-form" action="https://formsubmit.co/admin@blackstone-tech.co.za" method="POST" name="contact-form">
+                <input type="hidden" name="_subject" value="New free demo request: blackstone-tech.co.za">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://www.blackstone-tech.co.za/thanks.html">
+                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                <label>Your name
                     <input type="text" name="Name" placeholder="Full name" required autocomplete="name">
                 </label>
-                <label>Email Address
-                    <input type="email" name="Email" placeholder="you@company.com" required autocomplete="email">
+                <label>Email address
+                    <input type="email" name="email" placeholder="you@business.com" required autocomplete="email">
                 </label>
-                <label>Message
-                    <textarea name="Message" placeholder="Tell us about your idea or challenge" required></textarea>
+                <label>Business name
+                    <input type="text" name="Business" placeholder="e.g. Vaal Plumbing" required autocomplete="organization">
+                </label>
+                <label>Facebook, Instagram or current website
+                    <input type="text" name="Link" placeholder="Paste a link (optional)">
+                </label>
+                <label>What do you need?
+                    <select name="Need" required>
+                        <option value="Free homepage demo">Free homepage demo</option>
+                        <option value="New website">New website</option>
+                        <option value="AI assistant / automation">AI assistant / automation</option>
+                        <option value="Web or mobile app">Web or mobile app</option>
+                        <option value="Something else">Something else</option>
+                    </select>
+                </label>
+                <label>Tell us about your business
+                    <textarea name="Message" placeholder="What you do, where you work, anything you'd like on the site" required></textarea>
                 </label>
                 <button type="submit" class="btn btn-primary">
-                    Send Message
+                    Request my free demo
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
                 </button>
             </form>
+            <p class="form-note">Prefer email? <a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a></p>
         </div>
     </section>
 
@@ -865,21 +855,18 @@
                     <source srcset="logo-cropped.webp" type="image/webp">
                     <img class="footer-logo" src="logo-cropped.png" alt="Blackstone Tech logo" width="748" height="150">
                 </picture>
-                <p class="footer-desc">Building tomorrow's digital experiences with precision, passion, and innovation.</p>
+                <p class="footer-desc">Websites, web apps and AI assistants for growing businesses. Based in South Africa, working worldwide.</p>
                 <div class="footer-social">
-                    <a href="#" class="social-icon" aria-label="X (Twitter)">𝕏</a>
-                    <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
-                    <a href="#" class="social-icon" aria-label="Facebook">f</a>
-                    <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+                    <a href="https://www.facebook.com/61587165462459" class="social-icon" aria-label="Blackstone Tech on Facebook" target="_blank" rel="noopener">f</a>
                 </div>
             </div>
             <div class="footer-col">
                 <h4>Services</h4>
                 <ul>
-                    <li><a href="#services">Mobile Development</a></li>
-                    <li><a href="#services">Web Development</a></li>
-                    <li><a href="#services">UI/UX Design</a></li>
-                    <li><a href="#services">Digital Strategy</a></li>
+                    <li><a href="#services">Websites</a></li>
+                    <li><a href="#services">AI Assistants</a></li>
+                    <li><a href="#services">Web &amp; Mobile Apps</a></li>
+                    <li><a href="#services">Hosting &amp; Care</a></li>
                 </ul>
             </div>
             <div class="footer-col">
@@ -887,8 +874,8 @@
                 <ul>
                     <li><a href="#work">Work</a></li>
                     <li><a href="#process">Process</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="https://blackstone-os.marno-botha-4269.chatgpt.site/dashboard/" aria-label="Sign in to Blackstone OS">OS Login</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Free demo</a></li>
                 </ul>
             </div>
             <div class="footer-col">
