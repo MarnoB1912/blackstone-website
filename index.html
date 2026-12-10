@@ -293,6 +293,7 @@ details p{margin:0 0 22px;color:var(--ink2);max-width:60ch}
 .form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(75,141,240,.18)}
 .form .btn{justify-content:center;width:100%}
 .note{color:var(--ink3);font-size:14px;margin-top:22px}
+.formmsg{margin:0;padding:12px 14px;border-radius:12px;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.4);color:#fecaca;font-size:15px}
 @media(max-width:900px){.cta .wrap{grid-template-columns:1fr}}
 @media(max-width:560px){.form{grid-template-columns:1fr}}
 </style>
@@ -304,10 +305,8 @@ details p{margin:0 0 22px;color:var(--ink2);max-width:60ch}
       <p class="sub">Tell us about your business. We'll design your homepage and send you a private preview link, free.</p>
       <p class="note">Prefer email? <a href="mailto:admin@blackstone-tech.co.za">admin@blackstone-tech.co.za</a></p>
     </div>
-    <form class="form reveal" action="https://formsubmit.co/admin@blackstone-tech.co.za" method="POST">
-      <input type="hidden" name="_subject" value="New free demo request: blackstone-tech.co.za">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://www.blackstone-tech.co.za/thanks.html">
+    <form class="form reveal" action="/api/demo" method="POST">
+      <p class="formmsg full" id="formmsg" role="alert" hidden></p>
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Your name<input type="text" name="Name" required autocomplete="name"></label>
       <label>Email<input type="email" name="email" required autocomplete="email"></label>
@@ -358,6 +357,10 @@ async function play(){const id=++run;timers.forEach(clearTimeout);timers=[];box.
 const win=document.querySelector('.chatwin');let started=false;const start=()=>{if(!started){started=true;play()}};
 if('IntersectionObserver' in window){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){start();o.disconnect()}},{threshold:.35}).observe(win)}else start();
 document.getElementById('replay').addEventListener('click',play);
+// form result messages (set by /api/demo redirects)
+const st=new URLSearchParams(location.search).get('form'),fm=document.getElementById('formmsg');
+if(st&&fm){fm.textContent=st==='invalid'?'Please fill in your name, a valid email, your business name and a short message.':'Sorry, something went wrong sending your request. Please try again, or email admin@blackstone-tech.co.za.';fm.hidden=false}
+const fo=document.querySelector('form.form');fo&&fo.addEventListener('submit',()=>{const b=fo.querySelector('button');b.disabled=true;b.firstChild.textContent='Sending… '});
 }
 </script>
 </body>
