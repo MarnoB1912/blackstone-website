@@ -1,0 +1,4 @@
+<!DOCTYPE html><script>
+// Social post image bridge: sends the named images to the parent page (used for scheduling posts).
+(async()=>{for(const f of new URLSearchParams(location.search).get('f').split(',')){const b=await (await fetch(f)).arrayBuffer();parent.postMessage({bsImg:f,buf:b},'*',[b])}parent.postMessage({bsDone:1},'*')})();
+</script>
